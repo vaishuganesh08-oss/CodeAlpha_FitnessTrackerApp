@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏃 Fitness Tracker</h1>
+        <p>Track your fitness journey every day!</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Welcome Back! 👋</h2>
+            <p>Let's achieve your fitness goals today.</p>
+        </section>
+
+        <section class="dashboard">
+            <div class="card">
+                <h3>👟 Steps</h3>
+                <h2 id="steps">0</h2>
+                <p>Daily Steps</p>
+            </div>
+
+            <div class="card">
+                <h3>🔥 Calories</h3>
+                <h2 id="calories">0</h2>
+                <p>Calories Burned</p>
+            </div>
+
+            <div class="card">
+                <h3>⏱️ Workout</h3>
+                <h2 id="duration">0</h2>
+                <p>Minutes</p>
+            </div>
+        </section>
+        <section class="form-section">
+    <h2>👟 Update Daily Steps</h2>
+
+    <form id="stepsForm">
+        <label>Enter Today's Steps</label>
+        <input
+            type="number"
+            id="stepCount"
+            min="0"
+            placeholder="e.g. 5000"
+            required
+        >
+
+        <button type="submit">Save Steps</button>
+    </form>
+</section>
+
+<section class="activity-section">
+    <h2>📊 Weekly Workout Progress</h2>
+    <div id="weeklyChart" class="weekly-chart"></div>
+</section>
+
+        <section class="form-section">
+            <h2>➕ Add Your Workout</h2>
+
+            <form id="workoutForm">
+
+                <label>Exercise Type</label>
+                <input type="text" id="exercise"
+                    placeholder="e.g. Running" required>
+
+                <label>Workout Duration (minutes)</label>
+                <input type="number" id="workoutTime"
+                    min="1" placeholder="Enter minutes" required>
+
+                <label>Calories Burned</label>
+                <input type="number" id="burnedCalories"
+                    min="0" placeholder="Enter calories" required>
+
+                <button type="submit">Add Workout</button>
+
+            </form>
+        </section>
+
+        <section class="activity-section">
+            <h2>📋 Workout History</h2>
+            <div id="workoutList">
+                <p>No workouts added yet.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Fitness Tracker App | CodeAlpha Internship</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
